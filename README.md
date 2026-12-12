@@ -18,3 +18,7 @@ git clone https://github.com/soyleremo3/certificate-linkedin-pdf-restorer.git
 ```
 
 Skill tanımının tamamı için [SKILL.md](./SKILL.md) dosyasına bakın.
+
+## Lisans
+
+Bu proje [MIT Lisansı](./LICENSE) ile lisanslanmıştır.
